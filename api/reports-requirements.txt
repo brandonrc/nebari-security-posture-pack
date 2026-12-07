@@ -5,7 +5,7 @@
 openpyxl==3.1.5        # POA&M / inventory xlsx
 jinja2==3.1.6          # SAR HTML template
 weasyprint==70.0       # SAR PDF (needs system libs, see below)
-pyyaml==6.0.3          # data/stig_mapping.yaml (already a dependency)
+pyyaml==6.0.4          # data/stig_mapping.yaml (already a dependency)
 #
 # [project.optional-dependencies] dev
 jsonschema==4.26.0     # OSCAL assessment-results schema validation in tests/reports
